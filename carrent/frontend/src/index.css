@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+   font-family: "Roboto Condensed", sans-serif;
+}
+body{
+    background:#f8fafc;
+    color:#111827;
+}
+.hero-simple{
+    background:#f8fafc;
+    padding:72px 0;
+}
+.eyebrow{
+    display:inline-flex;
+    align-items:center;
+    background:#e8f5ee;
+    color:#146c43;
+    border:1px solid #cdebd9;
+    border-radius:999px;
+    font-weight:700;
+    padding:8px 14px;
+}
+.hero-title{
+    color:#111827;
+    font-size:clamp(2.4rem, 5vw, 4.6rem);
+    font-weight:800;
+    line-height:1.02;
+    margin-top:22px;
+}
+.hero-copy{
+    color:#64748b;
+    font-size:18px;
+    line-height:1.7;
+    margin-top:18px;
+    max-width:560px;
+}
+.search-panel{
+    background:#fff;
+    border:1px solid #e5e7eb;
+    border-radius:8px;
+    box-shadow:0 10px 30px rgba(15,23,42,0.06);
+    margin-top:32px;
+    padding:24px;
+}
+.search-panel .form-control,
+.search-panel .form-select,
+.form-control,
+.form-select{
+    border-radius:8px !important;
+}
+.hero-image{
+    border-radius:8px;
+    box-shadow:0 16px 40px rgba(15,23,42,0.16);
+    aspect-ratio:4/3;
+    object-fit:cover;
+}
+.owner-cta{
+    background:#ffffff;
+    border-top:1px solid #e5e7eb;
+    border-bottom:1px solid #e5e7eb;
+    padding:38px 0;
+}
+.owner-cta h2{
+    margin:0 0 8px;
+    font-weight:800;
+}
+.owner-cta p{
+    color:#64748b;
+    margin:0;
+}
+.card{
+    border-radius:8px !important;
+}
+.btn{
+    border-radius:8px !important;
+}
+.hero{
+    background-image: linear-gradient(#0000005b,#00000067),url("/img10.jpg");
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero h1{
+    font-size: 5vw;
+    color: #fff;
+}
+.car-card-image{
+    cursor: pointer;
+}
+.footer-icons{
+    font-size: 25px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+.banner{
+    background-image: linear-gradient(#000000ac,#00000097),url("/car1.jpg");
+    height: 50vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 50px;
+    background-attachment: fixed;
+    
+}
+.card-test{
+    background-color: #e7e4e4;
+    padding: 20px;
+    border-radius: 20px;
+}
+.image-testimonial{
+    border-radius: 50%;
+
+}
+
+.image-owner{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: 2px solid #0f0e15;
+    
+}
+.image-car-dashboard{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px black;
+}
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.8),
+      rgba(0, 0, 0, 0.8)
+    ),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d?w=1600");
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.brand-name {
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.brand-name span {
+  color: #0d6efd;
+}
+
+.custom-input {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white !important;
+  height: 50px;
+}
+
+.custom-input::placeholder {
+  color: #bdbdbd;
+}
+
+.custom-input:focus {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: #0d6efd !important;
+  box-shadow: none !important;
+  color: white !important;
+}
+
+.login-btn {
+  background: #0d6efd !important;
+  border: none !important;
+  height: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+}
+
+.forgot-link,
+.register-text a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.register-text {
+  text-align: center;
+  color: #d1d1d1;
+}
+
+
+
+
+
+/* dashboard */
+.dashboard-card{
+    transition: 0.3s ease;
+    border-radius: 15px;
+}
+
+.dashboard-card:hover{
+    transform: translateY(-5px);
+}
+
+.image-owner{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+}
+
+
+
+
+
+/* navbar */
+.nav-hover{
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.nav-hover::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0%;
+    height: 2px;
+    background-color: #198754;
+    transition: 0.3s ease;
+}
+
+.nav-hover:hover::after{
+    width: 100%;
+}
+
+.nav-hover:hover{
+    color: #198754 !important;
+}
+
+
+
+
+
+
+/* testimonials */
+.testimonial-section{
+    background-color: #f8f9fa;
+}
+
+.testimonial-card{
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.testimonial-card:hover{
+    transform: translateY(-8px);
+}
+
+.testimonial-img-wrapper{
+    overflow: hidden;
+}
+
+.testimonial-img{
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.testimonial-card:hover .testimonial-img{
+    transform: scale(1.05);
+}

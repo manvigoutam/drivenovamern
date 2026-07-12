@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: carrent
+    env: node
+    buildCommand: npm run install:all && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SEED_DEFAULT_DATA
+        value: true
+      - key: ENABLE_SESSION
+        value: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGO_URI
+        sync: false
+      - key: CLIENT_URL
+        sync: false
+      - key: OWNER_EMAIL
+        value: owner.admin@carrent.com
+      - key: OWNER_PASSWORD
+        sync: false
